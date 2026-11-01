@@ -1,0 +1,9 @@
+Package: com.ganbi.kbtheme
+Name: Keyboard Theme
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: Custom colors, background image and rain/snow effects for the iOS keyboard
+Maintainer: Ganbi
+Author: Ganbi
+Section: Tweaks
+Depends: preferenceloader, ellekit | mobilesubstrate
